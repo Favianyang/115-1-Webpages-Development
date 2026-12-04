@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="assets/css/navbar.css">
     <script src="assets/js/navbar.js" defer></script>
     <script src="assets/js/home-hero.js" defer></script>
+    <script src="assets/js/pre-exhibition.js" defer></script>
 </head>
 <body>
     <header id="navbar"></header>
@@ -31,6 +32,37 @@
                 <button type="button" class="carousel-btn prev" aria-label="上一張">&#10094;</button>
                 <button type="button" class="carousel-btn next" aria-label="下一張">&#10095;</button>
             </div>
+        </section>
+        <section class="exhibition-intro home-panel" aria-labelledby="exhibition-title">
+            <div class="exhibition-data">
+                <p>我們想說的，是一段翻轉既定印象的故事。</p>
+                <p>古代女子社會形象的定型，自班昭《女誡》始，社會期待女性能具備四德、卑弱自持的品格。</p>
+                <p>然而，仍有不少才女在持家之餘，修習四藝至臻於化境 ，最終名垂青史。</p>
+                <p>本次展覽介紹卓文君、蔡文姬、神秘老婆婆、衛夫人、管道昇以及陳書的故事，<br>藉由相關文物貼近她們的生命經驗，一同領略才女之風！</p>
+                <h2><a href="#pre-exhibition">在開始之前，我們想先邀請您，用幾個關鍵詞分享你對古代女子的想像</a></h2>
+            </div>
+        </section>
+        <section id="pre-exhibition" class="note-wall home-panel" aria-labelledby="note-wall-title">
+            <div class="note-wall-content">
+                <h2 id="note-wall-title">請大家在觀展之前，用幾個關鍵詞，分享你對古代女子的想像吧</h2>
+                <ul id="pre-exhibition-notes" class="note-grid" tabindex="-1" aria-label="便利貼區"></ul>
+                <div class="note-wall-actions">
+                    <p id="note-placement" role="status" hidden>點選紙面上的位置貼上便利貼。</p>
+                    <button id="open-note-dialog" class="note-button" type="button" aria-haspopup="dialog"><span aria-hidden="true">＋</span> 新增便利貼</button>
+                </div>
+            </div>
+            <dialog id="note-dialog" aria-labelledby="note-dialog-title">
+                <form id="pre-exhibition-form">
+                    <h3 id="note-dialog-title">新增便利貼</h3>
+                    <label for="note-keywords">你對古代女子的想像</label>
+                    <input id="note-keywords" name="keywords" type="text" maxlength="60" placeholder="輸入幾個關鍵詞" required autofocus>
+                    <p id="note-error" role="status"></p>
+                    <div class="note-dialog-actions">
+                        <button id="cancel-note" class="note-button note-button-secondary" type="button">取消</button>
+                        <button class="note-button" type="submit">選擇位置</button>
+                    </div>
+                </form>
+            </dialog>
         </section>
     </main>
     <footer id="footer"></footer>
