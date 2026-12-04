@@ -174,7 +174,7 @@
     transform: translate(calc(-1 * var(--note-x)), calc(-1 * var(--note-y)));
     width: min(9rem, 44%);
     min-height: 5rem;
-    padding: 0.65rem;
+    padding: 1.9rem 0.65rem 0.65rem;
     background: #fff0bb;
     border-top: 5px solid #e5ca77;
     box-shadow: 2px 4px 8px #624c4026;
@@ -187,9 +187,24 @@
     background: #ffe0cb;
     border-color: #e9b99a;
 }
-.note-grid li:hover, .note-grid li:focus, .note-grid li.is-dragging {
+.note-grid li:hover, .note-grid li:focus-within, .note-grid li.is-dragging {
     z-index: 1;
 }
 .note-grid li.is-dragging {
     cursor: grabbing;
+}
+.note-delete {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 1.75rem;
+    height: 1.75rem;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font-size: 1.25rem;
+    line-height: 1;
+}
+.note-delete:hover, .note-delete:focus-visible {
+    background-color: #624c401a;
 }

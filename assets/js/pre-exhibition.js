@@ -30,12 +30,26 @@ function moveTo(card, note, clientX, clientY, offsetX, offsetY) {
 function addNote(note) {
     const card = document.createElement("li");
     card.textContent = note.text;
+    const removeButton = document.createElement("button");
+    removeButton.type = "button";
+    removeButton.className = "note-delete";
+    removeButton.textContent = "×";
+    removeButton.setAttribute("aria-label", `刪除便利貼：${note.text}`);
+    removeButton.addEventListener("click", event => {
+        event.stopPropagation();
+        const nextCard = card.nextElementSibling || card.previousElementSibling;
+        notes = notes.filter(item => item !== note);
+        card.remove();
+        saveNotes();
+        (nextCard || (draft ? noteList : openNoteDialog)).focus({ preventScroll: true });
+    });
+    card.append(removeButton);
     card.tabIndex = 0;
     setPosition(card, note, note.x, note.y);
     noteList.append(card);
     let drag;
     card.addEventListener("pointerdown", event => {
-        if (draft || drag || event.button !== 0) return;
+        if (draft || drag || event.target === removeButton || event.button !== 0) return;
         const bounds = card.getBoundingClientRect();
         drag = { id: event.pointerId, x: event.clientX - bounds.left, y: event.clientY - bounds.top };
         card.setPointerCapture(drag.id);
@@ -52,7 +66,7 @@ function addNote(note) {
     });
     card.addEventListener("keydown", event => {
         const step = { ArrowLeft: [-0.05, 0], ArrowRight: [0.05, 0], ArrowUp: [0, -0.05], ArrowDown: [0, 0.05] }[event.key];
-        if (draft || !step) return;
+        if (draft || event.target === removeButton || !step) return;
         event.preventDefault();
         setPosition(card, note, note.x + step[0], note.y + step[1]);
         saveNotes();
@@ -113,7 +127,7 @@ noteList.addEventListener("keydown", event => {
         setDraft("");
         openNoteDialog.focus();
     }
-    if (event.key === "Enter" || event.key === " ") {
+    if ((event.key === "Enter" || event.key === " ") && !event.target.closest(".note-delete")) {
         event.preventDefault();
         placeNote();
     }
