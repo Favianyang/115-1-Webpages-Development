@@ -1,0 +1,40 @@
+# Local editor and assistant settings
+.vscode/
+.idea/
+.agents/
+.codex/
+.aws/
+*.code-workspace
+*.suo
+*.user
+*.local
+*.local.*
+
+# Secrets and environment overrides
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+
+# OS files, logs, and temporary files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+*.tmp
+*.swp
+*~
+/tmp/
+/temp/
+
+# Local dependencies, caches, and build outputs
+node_modules/
+.cache/
+.firebase/
+/dist/
+/build/
+/coverage/
