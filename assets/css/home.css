@@ -86,7 +86,7 @@
 .note-wall {
     place-items: stretch;
     padding: 0;
-    background: repeating-linear-gradient(0deg, #9d765a10 0 1px, transparent 1px 4px), repeating-linear-gradient(90deg, #9d765a0d 0 1px, transparent 1px 5px), #fbf7e9;
+    background: repeating-linear-gradient(0deg, transparent 0 23px, #9d765a20 23px 24px), repeating-linear-gradient(90deg, transparent 0 23px, #9d765a20 23px 24px), var(--color-background);
 }
 .note-wall-content {
     display: grid;
@@ -133,7 +133,7 @@
     padding: clamp(20px, 4vw, 32px);
     border: 1px solid #d6ba9b;
     border-radius: 16px;
-    background: #fbf7e9;
+    background: var(--color-background);
     color: #624c40;
 }
 .note-wall dialog::backdrop {
@@ -212,7 +212,6 @@
     align-content: center;
     gap: clamp(16px, 3vw, 36px);
     padding: clamp(20px, 4vh, 44px) 5%;
-    background: repeating-linear-gradient(0deg, transparent 0 36px, #e7dad180 36px 38px), repeating-linear-gradient(90deg, transparent 0 36px, #e7dad180 36px 38px), #fffdf7;
 }
 .exhibition-menu h2 {
     color: inherit;
@@ -230,7 +229,7 @@
     display: grid;
     place-items: center;
     aspect-ratio: 2.2;
-    background: repeating-linear-gradient(#f3e6d5 0 24px, #df9e88 24px 25px);
+    border: 1px solid #d6ba9b;
     font-size: clamp(1.1rem, 4vw, 2.5rem);
 }
 .exhibition-grid a:hover, .exhibition-grid a:focus-visible {
@@ -263,4 +262,47 @@
     background: var(--color-footer);
     color: #624c40;
     font-size: 1.6rem;
+}
+.exhibition-narrative .exhibition-data {
+    max-width: 46rem;
+    text-align: left;
+}
+.exhibition-narrative h1 {
+    text-align: center;
+}
+.exhibition-narrative h2 {
+    margin: 0 0 0.3em;
+}
+.exhibition-narrative section p {
+    text-indent: 2em;
+}
+.exhibition-closing {
+    margin-top: 0.5rem;
+    padding: 0.8rem 1rem;
+    border: 1px solid var(--color-heading);
+    border-radius: 1rem;
+    background: var(--color-heading);
+    text-align: center;
+}
+.exhibition-narrative {
+    color: var(--color-text);
+}
+.intro-artworks {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+    gap: 1rem;
+}
+.intro-artworks figure {
+    display: grid;
+    grid-template-rows: 1fr auto;
+    gap: 0.5rem;
+    text-align: center;
+}
+.intro-artworks img {
+    width: 100%;
+    height: clamp(10rem, 28vw, 16rem);
+    object-fit: contain;
+}
+.intro-artworks figcaption {
+    font-size: 0.9rem;
 }
