@@ -162,3 +162,13 @@
     flex-direction: column-reverse;
   }
 }
+@media (min-width: 769px) {
+  .chess-actions {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    justify-items: start;
+  }
+  .chess-actions > :last-child {
+    justify-self: end;
+  }
+}
