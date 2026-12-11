@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>抽籤｜四藝裡尋她</title>
+    <link rel="stylesheet" href="../assets/css/common.css">
+    <link rel="stylesheet" href="../assets/css/navbar.css">
+    <link rel="stylesheet" href="../assets/css/draw-lots.css">
+    <script src="../assets/js/navbar.js" defer></script>
+    <script src="../assets/js/draw-lots.js" defer></script>
+</head>
+<body>
+    <header id="navbar"></header>
+    <main id="draw-lots" class="lots-page">
+        <h1>圍棋十訣・抽籤</h1>
+        <div class="lots-layout">
+            <div class="lots-intro">
+                <img src="../assets/img/draw-lots/intro.jpg" alt="抽籤活動介紹">
+                <button id="draw-lot" class="lots-button" type="button" aria-haspopup="dialog">抽一支籤</button>
+            </div>
+            <div class="lots-cabinet" aria-hidden="true"></div>
+        </div>
+        <a class="lots-back" href="chess.html#draw-lots">返回棋展區</a>
+        <dialog id="lot-result" aria-labelledby="lot-title">
+            <form method="dialog" class="lot-close">
+                <button type="submit" aria-label="關閉解籤" autofocus>×</button>
+            </form>
+            <div class="lot-result-layout">
+                <img id="lot-image" alt="">
+                <div class="lot-copy">
+                    <p id="lot-number"></p>
+                    <h2 id="lot-title"></h2>
+                    <hr>
+                    <p class="lot-annotation">註釋：<span id="lot-meaning"></span></p>
+                    <dl>
+                        <div><dt>宜</dt><dd id="lot-do"></dd></div>
+                        <div><dt>忌</dt><dd id="lot-avoid"></dd></div>
+                    </dl>
+                    <hr>
+                    <p>嗨！抽到這支籤的人，我們想對你說：<br><span id="lot-message"></span></p>
+                </div>
+            </div>
+        </dialog>
+    </main>
+</body>
+</html>
