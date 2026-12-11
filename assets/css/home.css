@@ -48,6 +48,34 @@
 .carousel-btn.next {
     right: 12px;
 }
+.carousel-dots {
+    position: absolute;
+    bottom: 12px;
+    left: 50%;
+    z-index: 1;
+    display: flex;
+    transform: translateX(-50%);
+    border-radius: 999px;
+    background: #624c40b3;
+}
+.carousel-dot {
+    display: grid;
+    place-items: center;
+    width: 24px;
+    height: 26px;
+    border: 0;
+    background: none;
+}
+.carousel-dot::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border: 1px solid var(--color-background);
+    border-radius: 50%;
+}
+.carousel-dot[aria-current="true"]::before {
+    background: var(--color-background);
+}
 @media (prefers-reduced-motion: reduce) {
     .carousel-slide {
         transition: none;
