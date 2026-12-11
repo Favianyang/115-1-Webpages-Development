@@ -1,0 +1,161 @@
+.exhibition-panel {
+  min-height: calc(100vh - var(--navbar-height));
+  min-height: calc(100dvh - var(--navbar-height));
+  padding: clamp(32px, 5vw, 64px) 5%;
+  color: #3b322c;
+  line-height: 1.85;
+}
+
+.exhibition-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.page-title {
+  font-family: "Noto Serif TC", "PMingLiU", serif;
+  font-size: clamp(1.75rem, 4vw, 2.35rem);
+  color: var(--color-text);
+  font-weight: 700;
+  letter-spacing: 3px;
+  padding-bottom: 14px;
+  border-bottom: 2px solid var(--color-text);
+  margin-bottom: 24px;
+}
+
+.intro-text,
+.content-text {
+  font-size: 1.05rem;
+  text-indent: 2em;
+  margin-bottom: 24px;
+}
+
+.hashtag-title {
+  font-size: 1.2rem;
+  color: var(--color-text);
+  font-weight: 700;
+  margin-top: 36px;
+  margin-bottom: 12px;
+}
+
+.media-split {
+  display: flex;
+  gap: 28px;
+  align-items: stretch;
+  margin: 24px 0 36px;
+}
+
+.artifact-box {
+  flex: 1.15;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.artifact-box img {
+  max-height: 430px;
+  object-fit: contain;
+}
+
+.artifact-single {
+  margin: 24px auto 32px;
+  text-align: center;
+}
+
+.artifact-single img {
+  margin: 0 auto;
+  max-height: 460px;
+  object-fit: contain;
+}
+
+.artifact-single.wide img {
+  width: 100%;
+  max-height: 320px;
+}
+
+.caption {
+  margin-top: 10px;
+  font-size: 0.92rem;
+  color: #4a403a;
+  text-align: center;
+  line-height: 1.6;
+}
+
+.threads-card {
+  flex: 1;
+  background-color: var(--color-navbar);
+  padding: 20px 18px;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-background);
+}
+
+.threads-header {
+  text-align: center;
+  margin-bottom: 12px;
+  line-height: 1.45;
+}
+
+.threads-header .tag {
+  font-size: 1.08rem;
+  font-weight: 700;
+}
+
+.threads-header .sub {
+  font-size: 0.92rem;
+}
+
+.threads-card img {
+  max-width: 320px;
+  border-radius: 8px;
+}
+
+.exhibition-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 44px;
+}
+
+.back-link {
+  color: var(--color-text);
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+
+.next-btn {
+  display: inline-block;
+  background-color: var(--color-light);
+  color: var(--color-text);
+  font-family: "Noto Serif TC", "PMingLiU", serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  padding: 16px 32px;
+  border-radius: 24px;
+  letter-spacing: 2px;
+}
+
+.next-btn:hover {
+  background-color: #dccbc0;
+}
+
+.footer-bar {
+  width: 100%;
+  height: 72px;
+  background-color: var(--color-heading);
+}
+
+@media (max-width: 768px) {
+  .media-split {
+    flex-direction: column;
+  }
+
+  .exhibition-actions {
+    flex-direction: column-reverse;
+  }
+}
