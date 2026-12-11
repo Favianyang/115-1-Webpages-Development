@@ -64,15 +64,16 @@
 
 
 .artifact-single img {
-  width: min(100%, 620px); /* 讓圖片寬度放大到最大 620px（可依喜好改 600px ~ 750px） */
-  max-height: none;        /* 解除 450px 的高度限制 */
+  width: auto;
+  max-width: min(100%, 560px);
+  max-height: 75vh;
   margin: 0 auto;
   object-fit: contain;
 }
 
-
 .artifact-single.wide img {
   width: 100%;
+  max-width: 100%;
   max-height: none;
 }
 .caption {
