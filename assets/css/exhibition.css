@@ -62,17 +62,19 @@
   text-align: center;
 }
 
+
 .artifact-single img {
+  width: min(100%, 620px); /* 讓圖片寬度放大到最大 620px（可依喜好改 600px ~ 750px） */
+  max-height: none;        /* 解除 450px 的高度限制 */
   margin: 0 auto;
-  max-height: 460px;
   object-fit: contain;
 }
 
+
 .artifact-single.wide img {
   width: 100%;
-  max-height: 320px;
+  max-height: none;
 }
-
 .caption {
   margin-top: 10px;
   font-size: 0.92rem;
