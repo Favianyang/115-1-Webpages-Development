@@ -76,6 +76,19 @@
   object-fit: contain;
 }
 
+.event-img.solo {
+  grid-column: 1 / -1; 
+}
+
+.event-img.solo img {
+  width: auto;
+  max-width: min(100%, 560px);
+  max-height: 75vh;
+  aspect-ratio: auto;
+  object-fit: contain;
+  margin: 0 auto;
+}
+
 .caption {
   margin-top: 10px;
   font-size: 0.92rem;
