@@ -79,15 +79,16 @@
 .event-img.solo {
   grid-column: 1 / -1; 
   display: flex;
+  text-align: left;
 }
 
-.event-img.solo img {
+  .event-img.solo img {
   width: auto;
   max-width: min(100%, 560px);
   max-height: 75vh;
+  margin: 0;
   aspect-ratio: auto;
   object-fit: contain;
-  margin: 0 auto;
 }
 
 .caption {
