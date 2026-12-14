@@ -51,7 +51,7 @@
 
 .event-img {
   margin: 0; 
-  text-align: center;
+  text-align: left;
 }
 
 .event-img img {
@@ -85,7 +85,7 @@
   .event-img.solo img {
   width: auto;
   max-width: min(100%, 560px);
-  max-height: 75vh;
+  max-height: 50vh;
   margin: 0;
   aspect-ratio: auto;
   object-fit: contain;
