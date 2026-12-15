@@ -84,7 +84,7 @@
 
   .event-img.solo img {
   width: auto;
-  max-width: min(100%, 210px);
+  max-width: min(100%, 212px);
   max-height: 25vh;
   margin: 0;
   aspect-ratio: auto;
