@@ -1,16 +1,17 @@
 const targets = document.querySelectorAll('.event-img');
 
   const observer = new IntersectionObserver(
-    (entries, obs) => {
+    (entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
           entry.target.classList.add('is-visible');
-          obs.unobserve(entry.target);
+        } else {
+          entry.target.classList.remove('is-visible');
         }
       });
     },
     {
-      threshold: 0.15 
+      threshold: 0.15
     }
   );
 
