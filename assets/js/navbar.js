@@ -1,9 +1,9 @@
 const rootURL = new URL("../../", document.currentScript.src);
-async function loadNavbar() {
-    const container = document.getElementById("navbar");
+async function loadPartial(containerId, path) {
+    const container = document.getElementById(containerId);
     if (!container) return;
     try {
-        const response = await fetch(new URL("partial/navbar.html", rootURL));
+        const response = await fetch(new URL(path, rootURL));
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
         container.innerHTML = await response.text();
         container.querySelectorAll("[data-link]").forEach(link => {
@@ -16,7 +16,7 @@ async function loadNavbar() {
             }, { once: true });
             image.src = new URL(image.dataset.src, rootURL).href;
         });
-        initNavbar(container);
+        if (containerId === "navbar") initNavbar(container);
     } catch (error) {
         console.error("Failed to load navbar:", error);
     }
@@ -55,4 +55,5 @@ function initNavbar(container) {
         link.addEventListener("click", () => setMobileMenu(false));
     });
 }
-loadNavbar();
+loadPartial("navbar", "partial/navbar.html");
+loadPartial("footer", "partial/footer.html");

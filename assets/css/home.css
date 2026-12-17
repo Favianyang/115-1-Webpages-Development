@@ -284,12 +284,30 @@
     text-decoration: underline;
 }
 .site-footer {
-    display: flex;
-    justify-content: center;
+    display: grid;
+    gap: 0.75rem;
     padding: 1.5rem;
     background: var(--color-footer);
-    color: #624c40;
-    font-size: 1.6rem;
+    color: #241811;
+    text-align: center;
+}
+.footer-social {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 1.5rem;
+}
+.footer-social a {
+    display: grid;
+    justify-items: center;
+    gap: 0.35rem;
+}
+.footer-social a:hover span, .footer-social a:focus-visible span {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+}
+.footer-credits {
+    font-size: 0.9375rem;
 }
 .exhibition-narrative .exhibition-data {
     max-width: 46rem;
